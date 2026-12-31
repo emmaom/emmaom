@@ -1,7 +1,7 @@
 ## Hi! I'm Emma 
 ### Get in touch
-You can reach me via email or linkedin. <break/>
-email adress: emmaom@uio.no <break/>
+You can reach me via email or linkedin. \
+email adress: emmaom@uio.no \
 Linkedin profile: 
 #### Education
 #### Languages 
