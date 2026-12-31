@@ -1,9 +1,9 @@
 ## Hi! I'm Emma, and you can reach me via email or linkedin
 email adress: emmaom@uio.no
 Linkedin profile: 
-##### Education
-##### Languages 
-##### Current projects 
+#### Education
+#### Languages 
+#### Current projects 
 
 
 - 👀 I'm currently completing my bachelors degree in "Economy and Datascience"
